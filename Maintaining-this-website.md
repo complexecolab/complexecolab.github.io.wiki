@@ -1,6 +1,6 @@
 
 
-## About this website
+## Website overview
 
 This website is written with Hugo. Hugo is a system for writing website content mostly in markdown (.md files) and _rendering_ those files into html and css that a browser can make sense of.
 
