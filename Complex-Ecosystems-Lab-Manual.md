@@ -1,3 +1,1 @@
-Welcome to the complexecolab.github.io wiki!
-
-This can maybe sort-of be a lab manual.
+Welcome to the complexecolab.github.io wiki! This can serve as an easily-editable lab manual.
