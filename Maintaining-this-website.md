@@ -13,7 +13,9 @@ If your changes don't change the website, probably something has gone wrong with
 
 ## Updating the theme
 
-Run these commands from a terminal to update the hugo theme.
+This website uses the [clean white theme](https://github.com/zhaohuabing/hugo-theme-cleanwhite).
+
+Run these commands from a terminal if you want to update clean white for some reason (you don't need to do this often, if ever).
 
 ```
 cd themes/cleanwhite
