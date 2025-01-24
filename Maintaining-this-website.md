@@ -6,9 +6,9 @@ This website is written with Hugo. Hugo is a system for writing website content 
 
 All the markdown and other content of the website lives in this github repo. The website is also _served out of_ this repo, in a separate branch. A process is set up so that every time you push a change to the main branch, Hugo looks at all your markdown and other content, renders it to html, and pushes it to the website-serving- branch.
 
-To edit the website, clone this repo to your computer, make changes, and push changes in a commit to the main branch.
+To edit the website, clone this repo to your computer, make changes, and push changes in a commit to the main branch. To edit this website the fast way, you can also just navigate to the page you're trying to edit _on github.com_ and click the pencil icon to make changes and push a commit to main.
 
-If that doesn't change the website, probably something has gone wrong with the hugo deployment and you should just ask Brendan.
+If your changes don't change the website, probably something has gone wrong with the Hugo deployment. You can click on the `Actions` tab in github to see if there's an error message, but if you can't figure it out you should just ask Brendan.
 
 
 ## Updating the theme
