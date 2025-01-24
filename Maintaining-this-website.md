@@ -1,4 +1,6 @@
-To update the theme:
+This website is written with hugo.
+
+## To update the theme:
 
 ```
 cd themes/cleanwhite
