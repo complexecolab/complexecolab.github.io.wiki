@@ -1,6 +1,19 @@
-This website is written with hugo.
 
-## To update the theme:
+
+## About this website
+
+This website is written with Hugo. Hugo is a system for writing website content mostly in markdown (.md files) and _rendering_ those files into html and css that a browser can make sense of.
+
+All the markdown and other content of the website lives in this github repo. The website is also _served out of_ this repo, in a separate branch. A process is set up so that every time you push a change to the main branch, Hugo looks at all your markdown and other content, renders it to html, and pushes it to the website-serving- branch.
+
+To edit the website, clone this repo to your computer, make changes, and push changes in a commit to the main branch.
+
+If that doesn't change the website, probably something has gone wrong with the hugo deployment and you should just ask Brendan.
+
+
+## Updating the theme
+
+Run these commands from a terminal to update the hugo theme.
 
 ```
 cd themes/cleanwhite
